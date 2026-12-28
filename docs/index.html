@@ -2,17 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>ModelDB — mdc-lite and MDC Platform</title>
+<title>ModelDB: Encrypted Mobile Database and AI Data Server</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ModelDB is two encrypted-storage products: mdc-lite, a 348 KB embeddable key-value store for iOS, watchOS, Android and Wear OS apps, and MDC Platform, a conversational data server for AI models, documents and database tables. Compare them, read each one's details and open its documentation.">
+<meta name="description" content="ModelDB: mdc-lite, a 348 KB encrypted embedded key-value store for iOS, Android and wearables, and MDC Platform, a plain-English AI data server.">
 <meta name="keywords" content="ModelDB, mdc-lite, MDC Platform, embedded database, encrypted key-value store, conversational database, AI model storage, event sourcing, DNA-inspired storage, XChaCha20-Poly1305, AES-256-GCM">
 <meta name="author" content="Saji Pillai">
 <link rel="canonical" href="https://saji1970.github.io/ModelDB/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%2314161b'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='58' font-weight='700' fill='%23b23a2e' text-anchor='middle'%3E%C2%B7%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#14161b">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ModelDB">
-<meta property="og:title" content="ModelDB — mdc-lite and MDC Platform">
+<meta property="og:title" content="ModelDB: encrypted mobile database and AI data server">
 <meta property="og:description" content="Two encrypted-storage products: mdc-lite, an embeddable 348 KB key-value store for mobile and wearables, and MDC Platform, a conversational data server for AI models, documents and tables.">
 <meta property="og:url" content="https://saji1970.github.io/ModelDB/">
 <meta property="og:image" content="https://saji1970.github.io/ModelDB/og-image.png">
@@ -20,42 +24,59 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="mdc-lite: an encrypted store small enough to disappear into your app">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ModelDB — mdc-lite and MDC Platform">
+<meta name="twitter:title" content="ModelDB: encrypted mobile database and AI data server">
 <meta name="twitter:description" content="An embeddable encrypted store for apps, and a conversational data server. Compare, read the details, open the docs.">
 <meta name="twitter:image" content="https://saji1970.github.io/ModelDB/og-image.png">
+<meta name="twitter:image:alt" content="mdc-lite: an encrypted store small enough to disappear into your app">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "ModelDB",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem", "position": 1,
-      "item": {
-        "@type": "SoftwareSourceCode",
-        "name": "mdc-lite",
-        "description": "A 348 KB embeddable encrypted key-value store for iOS, watchOS, Android, and Wear OS apps, with DNA-encoded on-disk storage.",
-        "url": "https://saji1970.github.io/ModelDB/docs.html",
-        "codeRepository": "https://github.com/saji1970/ModelDB/tree/main/mdc-lite",
-        "programmingLanguage": "Rust",
-        "license": "https://www.apache.org/licenses/LICENSE-2.0",
-        "softwareVersion": "1.2.0",
-        "author": { "@type": "Person", "name": "Saji Pillai" }
-      }
+      "@type": "WebSite",
+      "@id": "https://saji1970.github.io/ModelDB/#website",
+      "url": "https://saji1970.github.io/ModelDB/",
+      "name": "ModelDB",
+      "description": "Encrypted storage in two products: mdc-lite, an embedded key-value store for mobile and wearable apps, and MDC Platform, a conversational data server for AI models, documents and tables.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://saji1970.github.io/ModelDB/#author" }
     },
     {
-      "@type": "ListItem", "position": 2,
-      "item": {
-        "@type": "SoftwareSourceCode",
-        "name": "MDC Platform",
-        "description": "A conversational data server: store AI models, images, documents and database tables together and work with them in plain sentences, through a browser app or a REST API.",
-        "url": "https://saji1970.github.io/ModelDB/platform.html",
-        "codeRepository": "https://github.com/saji1970/ModelDB/tree/main/mdc",
-        "programmingLanguage": "Python",
-        "license": "https://www.apache.org/licenses/LICENSE-2.0",
-        "author": { "@type": "Person", "name": "Saji Pillai" }
-      }
+      "@type": "Person",
+      "@id": "https://saji1970.github.io/ModelDB/#author",
+      "name": "Saji Pillai",
+      "url": "https://github.com/saji1970"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://saji1970.github.io/ModelDB/#mdc-lite",
+      "name": "mdc-lite",
+      "description": "A 348 KB embeddable encrypted key-value store for iOS, watchOS, Android, and Wear OS apps, with DNA-encoded on-disk storage.",
+      "url": "https://saji1970.github.io/ModelDB/docs.html",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Embedded database",
+      "operatingSystem": "iOS, watchOS, Android, Wear OS, macOS, Windows",
+      "softwareVersion": "1.2.0",
+      "downloadUrl": "https://github.com/saji1970/ModelDB/releases/tag/mdc-lite-v1.2.0",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "sameAs": "https://github.com/saji1970/ModelDB/tree/main/mdc-lite",
+      "author": { "@id": "https://saji1970.github.io/ModelDB/#author" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://saji1970.github.io/ModelDB/#mdc-platform",
+      "name": "MDC Platform",
+      "description": "A conversational data server: store AI models, images, documents and database tables together and work with them in plain sentences, through a browser app or a REST API.",
+      "url": "https://saji1970.github.io/ModelDB/platform.html",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Database server",
+      "operatingSystem": "Linux, macOS, Windows (Docker)",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "sameAs": "https://github.com/saji1970/ModelDB/tree/main/mdc",
+      "author": { "@id": "https://saji1970.github.io/ModelDB/#author" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
     }
   ]
 }
@@ -343,6 +364,7 @@
 </div>
 
 <div class="wrap" id="top">
+<main>
 
   <section id="hero" style="border-top: none;">
     <div class="eyebrow">ModelDB &nbsp;·&nbsp; <b>two products</b></div>
@@ -610,59 +632,59 @@ mdc_lite_close(store)</pre></div>
     <div class="feature-rows">
       <div class="frow">
         <div><span class="tag">Plain sentences</span><h3>Ask, don't query</h3></div>
-        <p>Create, read, update, delete and analyse by asking. Ambiguous words are clarified, deletes are confirmed, and no sentence ever becomes SQL — a deterministic validator, not the language model, decides what reaches storage. <a href="platform.html#no-sql">Read&nbsp;more&nbsp;→</a></p>
+        <p>Create, read, update, delete and analyse by asking. Ambiguous words are clarified, deletes are confirmed, and no sentence ever becomes SQL — a deterministic validator, not the language model, decides what reaches storage. <a href="platform.html#no-sql">More on plain sentences&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Object store</span><h3>Any bytes, classified by content</h3></div>
-        <p>AI models, images, documents, logs, tensors and tables are recognised from their content (not the filename) and tiered HOT / WARM / COLD / ARCHIVE. <a href="platform.html#other-objects">Read&nbsp;more&nbsp;→</a></p>
+        <p>AI models, images, documents, logs, tensors and tables are recognised from their content (not the filename) and tiered HOT / WARM / COLD / ARCHIVE. <a href="platform.html#other-objects">More on object store&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">AI models</span><h3>One layer, not the whole checkpoint</h3></div>
-        <p>A <code>.safetensors</code> file is parsed and every tensor stored and tiered on its own, so you can fetch a single layer without reading the rest. <a href="platform.html#models">Read&nbsp;more&nbsp;→</a></p>
+        <p>A <code>.safetensors</code> file is parsed and every tensor stored and tiered on its own, so you can fetch a single layer without reading the rest. <a href="platform.html#models">More on AI models&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">DNA-inspired archive</span><h3>Encrypted first, then A/C/G/T</h3></div>
-        <p>The ARCHIVE tier seals data with AES-256-GCM, then writes it as base letters, with error correction and a corruption simulator. A software simulation — no physical DNA. <a href="platform.html#tiers">Read&nbsp;more&nbsp;→</a></p>
+        <p>The ARCHIVE tier seals data with AES-256-GCM, then writes it as base letters, with error correction and a corruption simulator. A software simulation — no physical DNA. <a href="platform.html#tiers">More on DNA-inspired archive&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Databases and search</span><h3>Unlimited, isolated, searchable</h3></div>
-        <p>Create as many databases as you like, add typed tables, insert and browse — and <code>find</code> across every database and document at once. <a href="platform.html#multi-db">Read&nbsp;more&nbsp;→</a></p>
+        <p>Create as many databases as you like, add typed tables, insert and browse — and <code>find</code> across every database and document at once. <a href="platform.html#multi-db">More on databases and search&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Import</span><h3>Bring a design, a CSV, a script</h3></div>
-        <p>Attach a Markdown design document, CSV, SQL script, ER diagram or an MDC export. A SQL script is parsed, never run; nothing is written unless the whole file is valid, and nothing is overwritten. <a href="platform.html#import-export">Read&nbsp;more&nbsp;→</a></p>
+        <p>Attach a Markdown design document, CSV, SQL script, ER diagram or an MDC export. A SQL script is parsed, never run; nothing is written unless the whole file is valid, and nothing is overwritten. <a href="platform.html#import-export">More on import&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Export</span><h3>Take it out in the format you need</h3></div>
-        <p>CSV, SQL, Excel, a design document with an ER diagram, or an MDC export file another instance can import. Exports are plain files — the sealing protects data inside MDC, not what you download. <a href="platform.html#import-export">Read&nbsp;more&nbsp;→</a></p>
+        <p>CSV, SQL, Excel, a design document with an ER diagram, or an MDC export file another instance can import. Exports are plain files — the sealing protects data inside MDC, not what you download. <a href="platform.html#import-export">More on export&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Schema design</span><h3>Describe the tables, confirm, done</h3></div>
-        <p>Say <code>create database shop with customers(name, email), orders(total decimal)</code> or paste an ER diagram. MDC shows the design and creates it only when you reply yes. <a href="platform.html#import-export">Read&nbsp;more&nbsp;→</a></p>
+        <p>Say <code>create database shop with customers(name, email), orders(total decimal)</code> or paste an ER diagram. MDC shows the design and creates it only when you reply yes. <a href="platform.html#import-export">More on schema design&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Agent state streams</span><h3>Event sourcing, rebuilt as of any time</h3></div>
-        <p>An AI agent's state kept as a base plus timestamped events instead of an overwritten value, then rebuilt exactly as it was at any moment (model weights stay in the object store). Every record, including its times, is sealed per stream; a tampered or missing event is detected. <a href="platform.html#streams">Read&nbsp;more&nbsp;→</a></p>
+        <p>An AI agent's state kept as a base plus timestamped events instead of an overwritten value, then rebuilt exactly as it was at any moment (model weights stay in the object store). Every record, including its times, is sealed per stream; a tampered or missing event is detected. <a href="platform.html#streams">More on agent state streams&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Deleting</span><h3>Permanent, so it asks first</h3></div>
-        <p>Drop a database or table, delete a row or stream. MDC says what would be lost and waits — a database needs its name typed — and anything but a yes cancels. The default database is protected. <a href="platform.html#deleting">Read&nbsp;more&nbsp;→</a></p>
+        <p>Drop a database or table, delete a row or stream. MDC says what would be lost and waits — a database needs its name typed — and anything but a yes cancels. The default database is protected. <a href="platform.html#deleting">More on deleting data&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Storage Explorer</span><h3>A browser app with a chat panel</h3></div>
-        <p>Browse by type, tier or database; preview, archive or delete objects; and chat — import with a paperclip, export with a download button. <a href="platform.html#explorer">Read&nbsp;more&nbsp;→</a></p>
+        <p>Browse by type, tier or database; preview, archive or delete objects; and chat — import with a paperclip, export with a download button. <a href="platform.html#explorer">More on Storage Explorer&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">API and access</span><h3>Bearer tokens and four roles</h3></div>
-        <p>A REST API for your own UI or NLU (RASA included): every route needs a token, and its role — viewer, editor, db_admin, admin — decides what it may do. <a href="platform.html#security">Read&nbsp;more&nbsp;→</a></p>
+        <p>A REST API for your own UI or NLU (RASA included): every route needs a token, and its role — viewer, editor, db_admin, admin — decides what it may do. <a href="platform.html#security">More on API and access&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Monitoring</span><h3>A port that keeps publishing</h3></div>
-        <p>An optional second port serves CPU, memory and per-database statistics as Prometheus metrics, JSON and a live event stream, and can publish the same snapshots to Kafka for a dashboard or monitoring system. Read-only, off until you turn it on. <a href="platform.html#monitoring">Read&nbsp;more&nbsp;→</a></p>
+        <p>An optional second port serves CPU, memory and per-database statistics as Prometheus metrics, JSON and a live event stream, and can publish the same snapshots to Kafka for a dashboard or monitoring system. Read-only, off until you turn it on. <a href="platform.html#monitoring">More on monitoring&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Deployment</span><h3>Docker and Railway</h3></div>
-        <p>A Dockerfile and Railway config with a health check and a persistent volume; the deployed Explorer asks for the API token. <a href="platform.html#deployment">Read&nbsp;more&nbsp;→</a></p>
+        <p>A Dockerfile and Railway config with a health check and a persistent volume; the deployed Explorer asks for the API token. <a href="platform.html#deployment">More on deployment&nbsp;→</a></p>
       </div>
     </div>
     </div>
@@ -760,6 +782,8 @@ python -m mdc token issue my-integration --role editor</pre></div>
       </div>
     </div>
   </section>
+
+</main>
 
   <footer>
     <div class="footer-grid">
