@@ -2,15 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>MDC Platform — conversational database for AI models, no SQL required</title>
+<title>MDC Platform: Conversational Database for AI Models, No SQL</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A conversational data engine for AI models, images, documents, and database tables — queried entirely in plain sentences, no SQL required. Installation and usage guide.">
+<meta name="description" content="MDC Platform is a conversational database for AI models, images, documents and tables, queried in plain sentences with no SQL. Install and usage guide.">
 <meta name="keywords" content="conversational database, natural language database, no-code query, AI model storage, text to SQL alternative, RASA integration, FastAPI, NLP database, vector-free model storage">
 <meta name="author" content="Saji Pillai">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#14161b">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://saji1970.github.io/ModelDB/platform.html">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="MDC Platform">
+<meta property="og:site_name" content="ModelDB">
 <meta property="og:title" content="MDC Platform — no SQL required">
 <meta property="og:description" content="A conversational data engine for AI models, images, documents, and database tables — queried entirely in plain sentences. Support staff don't need query training.">
 <meta property="og:url" content="https://saji1970.github.io/ModelDB/platform.html">
@@ -22,6 +27,7 @@
 <meta name="twitter:title" content="MDC Platform — no SQL required">
 <meta name="twitter:description" content="Store and query AI models, images, documents, and database tables — entirely in plain sentences.">
 <meta name="twitter:image" content="https://saji1970.github.io/ModelDB/og-image-platform.png">
+<meta name="twitter:image:alt" content="MDC Platform: no SQL required">
 
 <script type="application/ld+json">
 {
@@ -32,6 +38,7 @@
   "codeRepository": "https://github.com/saji1970/ModelDB/tree/main/mdc",
   "programmingLanguage": "Python",
   "license": "https://github.com/saji1970/ModelDB/blob/main/mdc/LICENSE",
+  "url": "https://saji1970.github.io/ModelDB/platform.html",
   "applicationCategory": "DeveloperApplication",
   "author": { "@type": "Person", "name": "Saji Pillai" },
   "featureList": [
@@ -53,6 +60,16 @@
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ModelDB", "item": "https://saji1970.github.io/ModelDB/" },
+    { "@type": "ListItem", "position": 2, "name": "MDC Platform", "item": "https://saji1970.github.io/ModelDB/platform.html" }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=JetBrains+Mono:wght@400;500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -191,9 +208,9 @@
 <body>
 
 <div id="topbar">
-  <a class="brand" href="index.html">mdc<span class="dot">·</span>platform</a>
+  <a class="brand" href="./">mdc<span class="dot">·</span>platform</a>
   <nav>
-    <a href="index.html">ModelDB overview</a>
+    <a href="./">ModelDB overview</a>
     <a href="docs.html">mdc-lite docs</a>
     <a href="platform.html" class="current">Platform docs</a>
     <a href="https://github.com/saji1970/ModelDB/tree/main/mdc">Source</a>
@@ -343,7 +360,7 @@ state as of 12:00  -&gt;  mood=busy  goal="write report"  level=2</code></pre>
 
     <section id="vs-database">
       <h2>Versus a traditional database: size, speed, ease, cost</h2>
-      <p>MDC is not a faster or smaller database than PostgreSQL or SQLite, and it does not replace one for heavy workloads. It is much closer than it was: lookups by id take well under a millisecond and bulk loads are fast. What it offers is a different trade: a database you can run and use without SQL, drivers or a managed database service, at the price of some space and speed. This page gives the measurements, the access difference, and a cost example with its assumptions, so you can decide whether that trade fits. Everything here is for <strong>MDC Platform</strong>, with <a href="index.html#mdc-lite">mdc-lite</a> measured separately below.</p>
+      <p>MDC is not a faster or smaller database than PostgreSQL or SQLite, and it does not replace one for heavy workloads. It is much closer than it was: lookups by id take well under a millisecond and bulk loads are fast. What it offers is a different trade: a database you can run and use without SQL, drivers or a managed database service, at the price of some space and speed. This page gives the measurements, the access difference, and a cost example with its assumptions, so you can decide whether that trade fits. Everything here is for <strong>MDC Platform</strong>, with <a href="./#mdc-lite">mdc-lite</a> measured separately below.</p>
 
       <h3>Storage size</h3>
       <p>The same merchant-style records, each store loaded in one transaction and checkpointed:</p>
@@ -358,7 +375,7 @@ state as of 12:00  -&gt;  mood=busy  goal="write report"  level=2</code></pre>
         <tr><th>What</th><th>Measured</th></tr>
         <tr><td>Event streams (base plus 1,000 events)</td><td>1.18x the plain JSON: the sealing adds a nonce and tag to each record</td></tr>
         <tr><td>ARCHIVE tier</td><td><strong>1.00x</strong> the bytes archived (it was 4.00x). The encrypted bytes are the 2-bit sequence packed four bases to the byte; writing them as the letters A, C, G and T would take four times the space and add nothing, so the letters are produced on demand. Redundant copies, if you ask for them, are the only multiplier</td></tr>
-        <tr><td><a href="index.html#mdc-lite">mdc-lite</a>, 10,000 entries of about 116 bytes</td><td>6.4 MB for 1.1 MB of values (about 5.8x; a SQLite key-value table takes 1.5 MB). mdc-lite still writes its entries as A/C/G/T text, one file per key, so the file system rounds each up to its block size: 39 MB allocated, the same as one plain file per key. Changing that is a format change that has not been made</td></tr>
+        <tr><td><a href="./#mdc-lite">mdc-lite</a>, 10,000 entries of about 116 bytes</td><td>6.4 MB for 1.1 MB of values (about 5.8x; a SQLite key-value table takes 1.5 MB). mdc-lite still writes its entries as A/C/G/T text, one file per key, so the file system rounds each up to its block size: 39 MB allocated, the same as one plain file per key. Changing that is a format change that has not been made</td></tr>
       </table>
 
       <h3>Performance</h3>
@@ -396,7 +413,7 @@ state as of 12:00  -&gt;  mood=busy  goal="write report"  level=2</code></pre>
         <tr><td>The same with db.t4g.small</td><td>about $0.032 per hour</td><td>$26</td></tr>
         <tr><td>Azure Database for PostgreSQL, Burstable B1ms</td><td>about $12 compute a month in US East; storage not checked</td><td>$12 plus storage</td></tr>
         <tr><td><strong>MDC Platform on Railway</strong></td><td>Hobby plan $5 a month, which includes $5 of usage. Usage: memory $10 per GB (this server idled at about 97 MB resident: under $1), CPU $20 per vCPU (a lightly used server: under $1), volume $0.15 per GB (5 GB: $0.75)</td><td><strong>$5</strong> (usage of $2 to $3 is inside the included $5)</td></tr>
-        <tr><td><a href="index.html#mdc-lite">mdc-lite</a></td><td>Runs inside your app on the device</td><td>$0 for infrastructure</td></tr>
+        <tr><td><a href="./#mdc-lite">mdc-lite</a></td><td>Runs inside your app on the device</td><td>$0 for infrastructure</td></tr>
       </table>
       <p>On those assumptions the saving against the smallest RDS instance is about <strong>$9 a month (roughly 60%)</strong> and against a Multi-AZ or larger instance more. Google Cloud SQL and the other providers bill the same way (instance hours, storage, backups, transfer); use each provider's calculator for your region and size. AWS and Azure figures here come from third-party price summaries, because AWS's own page did not show them to me, so confirm them in the <a href="https://calculator.aws/">AWS Pricing Calculator</a> and the <a href="https://azure.microsoft.com/pricing/details/postgresql/flexible-server/">Azure page</a>; Railway's are from its <a href="https://docs.railway.com/pricing/plans">own documentation</a>.</p>
       <div class="callout"><strong>What the saving is, and is not</strong>It is the saving from not paying for an always-on managed instance for a small workload. It is not evidence that MDC is cheaper than PostgreSQL itself: PostgreSQL run in the same kind of container would cost about the same as MDC does. And an RDS instance includes things this does not: automated backups with point-in-time recovery, patching, optional Multi-AZ failover, and monitoring. Run MDC on a host without volume backups and you must make backups yourself. AWS also gives new accounts a free tier of RDS hours for a year, which removes the saving for that period. For a workload that needs real query speed, concurrency or SQL, the right comparison is no longer price.</div>
@@ -457,7 +474,7 @@ curl http://127.0.0.1:8000/models/AIM-58F0BB747C/tensors/linear.weight
           <p>Every byte in the ARCHIVE tier is mapped directly to 4 DNA bases - the same information-density idea real DNA-storage research is built on:</p>
           <pre class="code-block" style="margin-bottom:12px"><code>00 → A      01 → C      10 → G      11 → T</code></pre>
           <p>A real, working error-correction scheme (N-way repetition with majority voting across independently-corrupted copies) and a seeded corruption simulator sit on top of the encoding - modeling substitution, insertion, deletion, and dropout errors the way real DNA storage research does. This is a <strong>simulation</strong>: a string of ACGT characters in a database, not a molecule - no physical synthesis or sequencing anywhere in this codebase.</p>
-          <p>Every payload is <strong>AES-256-GCM encrypted before it's DNA-encoded</strong> - the ACGT sequence is ciphertext-as-base-letters, not plaintext-as-base-letters, so it's unreadable without the key this backend holds. The mapping above is public (you're reading it), so encoding plaintext directly would only be obfuscation; encryption is what actually makes the archive tier unreadable outside MDC's own API/CLI. <a href="index.html#mdc-lite">mdc-lite</a> stores every entry the same way.</p>
+          <p>Every payload is <strong>AES-256-GCM encrypted before it's DNA-encoded</strong> - the ACGT sequence is ciphertext-as-base-letters, not plaintext-as-base-letters, so it's unreadable without the key this backend holds. The mapping above is public (you're reading it), so encoding plaintext directly would only be obfuscation; encryption is what actually makes the archive tier unreadable outside MDC's own API/CLI. <a href="./#mdc-lite">mdc-lite</a> stores every entry the same way.</p>
           <p><a href="https://github.com/saji1970/ModelDB/blob/main/DNA-STORAGE-WHITEPAPER.md">Read the full whitepaper →</a> for the error-correction design, the corruption model, and an honest, specific answer to "does this use quantum encryption?" (short version: no - and here's what quantum computing actually does and doesn't threaten about long-retention archival data).</p>
           <p style="color:var(--text-dim); font-size:13.5px; margin-bottom:0;"><strong style="color:var(--text);">Phase 2 (planned, not yet built):</strong> extending DNA-tier features further on the platform side - stronger ECC, a Windows CLI bridge that can open an mdc-lite store directly when a phone/wearable is connected, and research into applying the same tier beyond archival storage.</p>
         </div>
