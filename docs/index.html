@@ -632,59 +632,59 @@ mdc_lite_close(store)</pre></div>
     <div class="feature-rows">
       <div class="frow">
         <div><span class="tag">Plain sentences</span><h3>Ask, don't query</h3></div>
-        <p>Create, read, update, delete and analyse by asking. Ambiguous words are clarified, deletes are confirmed, and no sentence ever becomes SQL — a deterministic validator, not the language model, decides what reaches storage. <a href="platform.html#no-sql">Read&nbsp;more&nbsp;→</a></p>
+        <p>Create, read, update, delete and analyse by asking. Ambiguous words are clarified, deletes are confirmed, and no sentence ever becomes SQL — a deterministic validator, not the language model, decides what reaches storage. <a href="platform.html#no-sql">More on plain sentences&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Object store</span><h3>Any bytes, classified by content</h3></div>
-        <p>AI models, images, documents, logs, tensors and tables are recognised from their content (not the filename) and tiered HOT / WARM / COLD / ARCHIVE. <a href="platform.html#other-objects">Read&nbsp;more&nbsp;→</a></p>
+        <p>AI models, images, documents, logs, tensors and tables are recognised from their content (not the filename) and tiered HOT / WARM / COLD / ARCHIVE. <a href="platform.html#other-objects">More on object store&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">AI models</span><h3>One layer, not the whole checkpoint</h3></div>
-        <p>A <code>.safetensors</code> file is parsed and every tensor stored and tiered on its own, so you can fetch a single layer without reading the rest. <a href="platform.html#models">Read&nbsp;more&nbsp;→</a></p>
+        <p>A <code>.safetensors</code> file is parsed and every tensor stored and tiered on its own, so you can fetch a single layer without reading the rest. <a href="platform.html#models">More on AI models&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">DNA-inspired archive</span><h3>Encrypted first, then A/C/G/T</h3></div>
-        <p>The ARCHIVE tier seals data with AES-256-GCM, then writes it as base letters, with error correction and a corruption simulator. A software simulation — no physical DNA. <a href="platform.html#tiers">Read&nbsp;more&nbsp;→</a></p>
+        <p>The ARCHIVE tier seals data with AES-256-GCM, then writes it as base letters, with error correction and a corruption simulator. A software simulation — no physical DNA. <a href="platform.html#tiers">More on DNA-inspired archive&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Databases and search</span><h3>Unlimited, isolated, searchable</h3></div>
-        <p>Create as many databases as you like, add typed tables, insert and browse — and <code>find</code> across every database and document at once. <a href="platform.html#multi-db">Read&nbsp;more&nbsp;→</a></p>
+        <p>Create as many databases as you like, add typed tables, insert and browse — and <code>find</code> across every database and document at once. <a href="platform.html#multi-db">More on databases and search&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Import</span><h3>Bring a design, a CSV, a script</h3></div>
-        <p>Attach a Markdown design document, CSV, SQL script, ER diagram or an MDC export. A SQL script is parsed, never run; nothing is written unless the whole file is valid, and nothing is overwritten. <a href="platform.html#import-export">Read&nbsp;more&nbsp;→</a></p>
+        <p>Attach a Markdown design document, CSV, SQL script, ER diagram or an MDC export. A SQL script is parsed, never run; nothing is written unless the whole file is valid, and nothing is overwritten. <a href="platform.html#import-export">More on import&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Export</span><h3>Take it out in the format you need</h3></div>
-        <p>CSV, SQL, Excel, a design document with an ER diagram, or an MDC export file another instance can import. Exports are plain files — the sealing protects data inside MDC, not what you download. <a href="platform.html#import-export">Read&nbsp;more&nbsp;→</a></p>
+        <p>CSV, SQL, Excel, a design document with an ER diagram, or an MDC export file another instance can import. Exports are plain files — the sealing protects data inside MDC, not what you download. <a href="platform.html#import-export">More on export&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Schema design</span><h3>Describe the tables, confirm, done</h3></div>
-        <p>Say <code>create database shop with customers(name, email), orders(total decimal)</code> or paste an ER diagram. MDC shows the design and creates it only when you reply yes. <a href="platform.html#import-export">Read&nbsp;more&nbsp;→</a></p>
+        <p>Say <code>create database shop with customers(name, email), orders(total decimal)</code> or paste an ER diagram. MDC shows the design and creates it only when you reply yes. <a href="platform.html#import-export">More on schema design&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Agent state streams</span><h3>Event sourcing, rebuilt as of any time</h3></div>
-        <p>An AI agent's state kept as a base plus timestamped events instead of an overwritten value, then rebuilt exactly as it was at any moment (model weights stay in the object store). Every record, including its times, is sealed per stream; a tampered or missing event is detected. <a href="platform.html#streams">Read&nbsp;more&nbsp;→</a></p>
+        <p>An AI agent's state kept as a base plus timestamped events instead of an overwritten value, then rebuilt exactly as it was at any moment (model weights stay in the object store). Every record, including its times, is sealed per stream; a tampered or missing event is detected. <a href="platform.html#streams">More on agent state streams&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Deleting</span><h3>Permanent, so it asks first</h3></div>
-        <p>Drop a database or table, delete a row or stream. MDC says what would be lost and waits — a database needs its name typed — and anything but a yes cancels. The default database is protected. <a href="platform.html#deleting">Read&nbsp;more&nbsp;→</a></p>
+        <p>Drop a database or table, delete a row or stream. MDC says what would be lost and waits — a database needs its name typed — and anything but a yes cancels. The default database is protected. <a href="platform.html#deleting">More on deleting data&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Storage Explorer</span><h3>A browser app with a chat panel</h3></div>
-        <p>Browse by type, tier or database; preview, archive or delete objects; and chat — import with a paperclip, export with a download button. <a href="platform.html#explorer">Read&nbsp;more&nbsp;→</a></p>
+        <p>Browse by type, tier or database; preview, archive or delete objects; and chat — import with a paperclip, export with a download button. <a href="platform.html#explorer">More on Storage Explorer&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">API and access</span><h3>Bearer tokens and four roles</h3></div>
-        <p>A REST API for your own UI or NLU (RASA included): every route needs a token, and its role — viewer, editor, db_admin, admin — decides what it may do. <a href="platform.html#security">Read&nbsp;more&nbsp;→</a></p>
+        <p>A REST API for your own UI or NLU (RASA included): every route needs a token, and its role — viewer, editor, db_admin, admin — decides what it may do. <a href="platform.html#security">More on API and access&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Monitoring</span><h3>A port that keeps publishing</h3></div>
-        <p>An optional second port serves CPU, memory and per-database statistics as Prometheus metrics, JSON and a live event stream, and can publish the same snapshots to Kafka for a dashboard or monitoring system. Read-only, off until you turn it on. <a href="platform.html#monitoring">Read&nbsp;more&nbsp;→</a></p>
+        <p>An optional second port serves CPU, memory and per-database statistics as Prometheus metrics, JSON and a live event stream, and can publish the same snapshots to Kafka for a dashboard or monitoring system. Read-only, off until you turn it on. <a href="platform.html#monitoring">More on monitoring&nbsp;→</a></p>
       </div>
       <div class="frow">
         <div><span class="tag">Deployment</span><h3>Docker and Railway</h3></div>
-        <p>A Dockerfile and Railway config with a health check and a persistent volume; the deployed Explorer asks for the API token. <a href="platform.html#deployment">Read&nbsp;more&nbsp;→</a></p>
+        <p>A Dockerfile and Railway config with a health check and a persistent volume; the deployed Explorer asks for the API token. <a href="platform.html#deployment">More on deployment&nbsp;→</a></p>
       </div>
     </div>
     </div>
